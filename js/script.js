@@ -46,8 +46,8 @@ const I18N_DICTIONARY = {
     hero_stat_recommend: 'Klien Merekomendasikan',
     hero_stat_rating: 'Rating Kepuasan',
     hero_promo_badge: 'Promo Musim Liburan',
-    hero_promo_title: 'Explore Bali & Labuan Bajo',
-    hero_promo_price: 'Mulai Rp1.950.000 / pax • All-In Fasilitas',
+    hero_promo_title: 'Explore Candi Borobudur Magelang',
+    hero_promo_price: 'Mulai Rp350.000 / pax • Start Magelang',
     hero_promo_btn: 'Cek Promo',
     hero_card_honest_title: 'Harga Jujur',
     hero_card_honest_desc: 'Tanpa Biaya Tersembunyi',
@@ -58,7 +58,7 @@ const I18N_DICTIONARY = {
     qs_title: 'Cari Cepat Paket Wisata & Armada',
     qs_subtitle: 'Pilih destinasi dan jadwal rencana keberangkatan Anda',
     qs_dest_label: 'Tujuan Wisata / Kata Kunci',
-    qs_dest_placeholder: 'Misal: Bali, Bajo, Jepang, Bus...',
+    qs_dest_placeholder: 'Misal: Borobudur, Magelang, Bali, Bus...',
     qs_cat_label: 'Kategori Perjalanan',
     qs_cat_all: 'Semua Kategori',
     qs_cat_domestic: 'Wisata Domestik',
@@ -202,7 +202,7 @@ const I18N_DICTIONARY = {
       'Biro perjalanan wisata resmi yang berkomitmen menghadirkan pengalaman liburan berkualitas, aman, dan berkesan ke berbagai destinasi unggulan Nusantara maupun mancanegara.',
     footer_quick_links: 'Tautan Cepat',
     footer_popular_pkgs: 'Paket & Layanan Populer',
-    footer_pop_1: 'Paket Wisata Bali & Nusa Penida',
+    footer_pop_1: 'Paket Wisata Candi Borobudur (Start Magelang)',
     footer_pop_2: 'Sailing Komodo Labuan Bajo Phinisi',
     footer_pop_3: 'Tour Jepang & 3 Negara Asia',
     footer_pop_4: 'Paket Honeymoon Private Pool Villa',
@@ -256,8 +256,8 @@ const I18N_DICTIONARY = {
     hero_stat_recommend: 'Client Recommendation',
     hero_stat_rating: 'Satisfaction Rating',
     hero_promo_badge: 'Holiday Season Promo',
-    hero_promo_title: 'Explore Bali & Labuan Bajo',
-    hero_promo_price: 'From Rp1,950,000 / pax • All-In Facilities',
+    hero_promo_title: 'Explore Borobudur Temple Magelang',
+    hero_promo_price: 'From Rp350,000 / pax • Start Magelang',
     hero_promo_btn: 'View Promo',
     hero_card_honest_title: 'Transparent Price',
     hero_card_honest_desc: 'Zero Hidden Fees',
@@ -268,7 +268,7 @@ const I18N_DICTIONARY = {
     qs_title: 'Quick Search Tour Packages & Fleet',
     qs_subtitle: 'Select your preferred destination and planned departure date',
     qs_dest_label: 'Destination / Keyword',
-    qs_dest_placeholder: 'E.g., Bali, Komodo, Japan, Bus...',
+    qs_dest_placeholder: 'E.g., Borobudur, Magelang, Bali, Bus...',
     qs_cat_label: 'Travel Category',
     qs_cat_all: 'All Categories',
     qs_cat_domestic: 'Domestic Tours',
@@ -412,7 +412,7 @@ const I18N_DICTIONARY = {
       'A licensed tour and travel agency committed to delivering safe, high-quality, and memorable holiday experiences across Indonesia and international destinations.',
     footer_quick_links: 'Quick Links',
     footer_popular_pkgs: 'Popular Packages & Services',
-    footer_pop_1: 'Bali & Nusa Penida Tour Package',
+    footer_pop_1: 'Borobudur Temple Tour (From Magelang)',
     footer_pop_2: 'Labuan Bajo Phinisi Komodo Sailing',
     footer_pop_3: 'Japan & 3-Country Asia Tours',
     footer_pop_4: 'Private Pool Villa Honeymoon Package',
@@ -443,6 +443,62 @@ const I18N_DICTIONARY = {
  * Data Paket Wisata dalam 2 Bahasa (ID & EN)
  */
 const TOUR_PACKAGES = [
+  {
+    id: 'borobudur-magelang-1h',
+    category: 'Domestik',
+    price: 350000,
+    originalPrice: 450000,
+    rating: 5.0,
+    reviews: 268,
+    badgeColor: 'bg-amber-500 text-slate-950',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise_at_Borobudur_temple.jpg?width=1000',
+    i18n: {
+      id: {
+        title: 'Paket Wisata Candi Borobudur & Keliling Magelang (Start Magelang)',
+        destination: 'Candi Borobudur, Magelang',
+        categoryLabel: 'Domestik',
+        duration: '1 Hari (Full Day)',
+        unit: 'per pax (Min. 4 Pax • Start Magelang)',
+        badge: 'Unggulan Lokal',
+        imageAlt: 'Pemandangan megah Candi Borobudur di Magelang Jawa Tengah saat pagi hari',
+        highlights: [
+          'Penjemputan Area Magelang & Muntilan (PP)',
+          'Tiket Masuk & Naik Struktur Candi Borobudur',
+          'Wisata VW Safari Desa Wisata & Punthuk Setumbu',
+          'Makan Siang Kuliner Khas Magelang & Air Mineral',
+          'Pemandu Lokal Resmi & Dokumentasi Foto'
+        ],
+        itinerary: [
+          '05.00 – 07.30 WIB: Penjemputan di titik kumpul Magelang / Muntilan – Menikmati Sunrise Punthuk Setumbu & Gereja Ayam Bukit Rhema.',
+          '08.00 – 11.30 WIB: Eksplorasi Candi Borobudur (Naik Struktur Candi ditemani pemandu resmi) & Candi Pawon / Mendut.',
+          '12.00 – 14.00 WIB: Makan siang kuliner khas Magelang & berkeliling Desa Wisata Borobudur dengan VW Safari (Batik, Gula Jawa, Kopi Luwak).',
+          '14.30 – 16.00 WIB: Belanja oleh-oleh khas Magelang (Getuk Trio / Wajik Week) – Pengantaran kembali ke Magelang / Muntilan.'
+        ]
+      },
+      en: {
+        title: 'Borobudur Temple & Magelang Heritage Tour (From Magelang)',
+        destination: 'Borobudur Temple, Magelang',
+        categoryLabel: 'Domestic',
+        duration: '1 Day (Full Day)',
+        unit: 'per pax (Min. 4 Pax • Start Magelang)',
+        badge: 'Local Favorite',
+        imageAlt: 'Majestic view of Borobudur Temple in Magelang Central Java in the morning',
+        highlights: [
+          'Pick-up & Drop-off in Magelang / Muntilan Area',
+          'Borobudur Temple Entrance & Climb-Up Ticket',
+          'VW Safari Village Tour & Punthuk Setumbu Sunrise',
+          'Authentic Magelang Culinary Lunch & Mineral Water',
+          'Licensed Local Guide & Photo Documentation'
+        ],
+        itinerary: [
+          '05:00 – 07:30: Pick-up from Magelang / Muntilan – Sunrise view at Punthuk Setumbu Hill & Bukit Rhema.',
+          '08:00 – 11:30: Guided Borobudur Temple exploration (including monument climb-up) & Pawon / Mendut Temple.',
+          '12:00 – 14:00: Traditional Magelang lunch & Classic VW Safari tour through Borobudur tourist villages.',
+          '14:30 – 16:00: Magelang souvenir shopping – Private drop-off back to Magelang / Muntilan.'
+        ]
+      }
+    }
+  },
   {
     id: 'bali-nusa-penida-4h3m',
     category: 'Domestik',

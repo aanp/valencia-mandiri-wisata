@@ -17,6 +17,12 @@
   />
   <meta name="author" content="PT Valencia Mandiri Wisata" />
   <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://valenciamandiri.biz.id/" />
+
+  <!-- Google Search & Browser Favicon -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="/assets/logo.png" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
@@ -29,7 +35,7 @@
   />
   <meta
     property="og:image"
-    content="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1200&q=80"
+    content="https://commons.wikimedia.org/wiki/Special:FilePath/Borobudur_Sunrise.jpg?width=1200"
   />
 
   <!-- Google Fonts -->
@@ -59,8 +65,7 @@
     };
   </script>
 
-  <!-- Favicon & Custom Stylesheet -->
-  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="css/style.css" />
 
   <!-- Structured Data (JSON-LD) for TravelAgency SEO -->
@@ -70,6 +75,8 @@
     "@type": "TravelAgency",
     "name": "PT Valencia Mandiri Wisata",
     "alternateName": "Valencia Mandiri Wisata",
+    "url": "https://valenciamandiri.biz.id/",
+    "logo": "https://valenciamandiri.biz.id/assets/logo.png",
     "description": "Biro perjalanan wisata resmi yang melayani paket wisata domestik, internasional, honeymoon, company gathering, dan sewa transportasi pariwisata.",
     "telephone": "+62-817-202-578",
     "email": "ullatifah@gmail.com",
@@ -82,7 +89,7 @@
       "addressCountry": "ID"
     },
     "openingHours": "Mo-Sa 08:00-20:00",
-    "priceRange": "Rp1.450.000 - Rp18.900.000"
+    "priceRange": "Rp350.000 - Rp18.900.000"
   }
   </script>
 </head>
@@ -129,10 +136,9 @@
         <!-- Brand Logo -->
         <a href="#beranda" class="flex items-center gap-3 group" aria-label="Valencia Mandiri Wisata">
           <img
-            src="assets/logo.svg"
-            alt="Logo Valencia Mandiri Wisata"
-            onerror="this.onerror=null;this.src='assets/logo.jpg';"
-            class="w-12 h-12 rounded-full object-cover shadow-md group-hover:scale-105 transition-transform bg-white"
+            src="assets/logo.png"
+            alt="Logo Valencia Mandiri Tour &amp; Travel"
+            class="h-14 w-auto object-contain drop-shadow-sm group-hover:scale-105 transition-transform"
           />
           <div>
             <span class="block text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 leading-none">
@@ -330,16 +336,16 @@
             <div class="relative bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-4 shadow-2xl">
               <div class="rounded-2xl overflow-hidden aspect-[4/3] relative">
                 <img
-                  src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80"
-                  alt="Destinasi unggulan Nusa Penida Bali bersama Valencia Mandiri Wisata"
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Borobudur_Sunrise_and_Volcano_View.jpg?width=1000"
+                  alt="Candi Borobudur Magelang saat matahari terbit bersama Valencia Mandiri Wisata"
                   class="w-full h-full object-cover"
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                 <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between">
                   <div>
                     <span data-i18n="hero_promo_badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-500 text-slate-950">Promo Musim Liburan</span>
-                    <h2 data-i18n="hero_promo_title" class="text-lg font-bold text-white mt-1.5">Explore Bali &amp; Labuan Bajo</h2>
-                    <p data-i18n="hero_promo_price" class="text-xs text-slate-200">Mulai Rp1.950.000 / pax • All-In Fasilitas</p>
+                    <h2 data-i18n="hero_promo_title" class="text-lg font-bold text-white mt-1.5">Explore Candi Borobudur Magelang</h2>
+                    <p data-i18n="hero_promo_price" class="text-xs text-slate-200">Mulai Rp350.000 / pax • Start Magelang</p>
                   </div>
                   <a href="#paket-wisata" data-i18n="hero_promo_btn" class="px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-xs font-bold text-white transition-colors">
                     Cek Promo
@@ -394,7 +400,7 @@
                 id="hero-destination"
                 type="text"
                 data-i18n-placeholder="qs_dest_placeholder"
-                placeholder="Misal: Bali, Bajo, Jepang, Bus..."
+                placeholder="Misal: Borobudur, Magelang, Bali, Bus..."
                 class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
               />
             </div>
@@ -1215,13 +1221,14 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
         <!-- Col 1: Brand Info -->
         <div class="lg:col-span-4 space-y-4">
-          <div class="flex items-center gap-3">
-            <img
-              src="assets/logo.svg"
-              alt="Logo Valencia Mandiri Wisata"
-              onerror="this.onerror=null;this.src='assets/logo.jpg';"
-              class="w-12 h-12 rounded-full object-cover shadow-md bg-white"
-            />
+          <div class="flex items-center gap-3.5">
+            <div class="bg-white/95 p-1.5 rounded-2xl shadow-md shrink-0">
+              <img
+                src="assets/logo.png"
+                alt="Logo Valencia Mandiri Tour &amp; Travel"
+                class="h-14 w-auto object-contain"
+              />
+            </div>
             <div>
               <span class="block text-lg font-extrabold text-white leading-none">VALENCIA MANDIRI WISATA</span>
               <span class="block text-[11px] text-amber-400 font-semibold tracking-wider uppercase mt-1">PT Valencia Mandiri Wisata</span>
@@ -1287,7 +1294,7 @@
           <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
             <li>
               <a href="#paket-wisata" data-i18n="footer_pop_1" onclick="setPackageCategory('Domestik')" class="hover:text-amber-400 transition-colors">
-                Paket Wisata Bali &amp; Nusa Penida
+                Paket Wisata Candi Borobudur (Start Magelang)
               </a>
             </li>
             <li>
@@ -1405,10 +1412,9 @@
       <div class="bg-gradient-to-r from-emerald-600 to-teal-600 p-4 text-white flex items-center justify-between">
         <div class="flex items-center gap-2.5">
           <img
-            src="assets/logo.svg"
-            alt="Logo Valencia Mandiri Wisata"
-            onerror="this.onerror=null;this.src='assets/logo.jpg';"
-            class="w-10 h-10 rounded-full object-cover bg-white shadow-sm"
+            src="assets/logo.png"
+            alt="Logo Valencia Mandiri Tour &amp; Travel"
+            class="w-11 h-11 rounded-xl object-contain bg-white p-1 shadow-sm"
           />
           <div>
             <div class="text-sm font-bold leading-tight">CS Valencia Mandiri Wisata</div>

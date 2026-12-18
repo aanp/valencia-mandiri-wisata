@@ -1,0 +1,15 @@
+# Skrip lokal publish (tidak perlu ikut di-upload ke GitHub)
+publish-github.bat
+
+# File referensi / backup lokal
+Valencia Mandiri Tour & Travel*.html
+Valencia Mandiri Tour & Travel*_files/
+Logo website.png
+logo valencia.png
+logo.jpg
+Favicon ICO.ico
+
+# File sistem OS
+.DS_Store
+Thumbs.db
+desktop.ini

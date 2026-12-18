@@ -14,7 +14,7 @@ Website profil & katalog reservasi perjalanan untuk **PT Valencia Mandiri Wisata
 Valencia mandiri/
 ├── index.html       # Halaman utama website (HTML5 Semantik, SEO & Atribut Multi-Bahasa)
 ├── assets/
-│   └── logo.svg     # Logo resmi Valencia Mandiri (VM)
+│   └── logo.png     # Logo resmi Valencia Mandiri Tour & Travel
 ├── css/
 │   └── style.css    # Stylesheet kustom & animasi modern
 ├── js/
